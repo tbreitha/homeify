@@ -21,6 +21,8 @@ class MainActivity : Activity() {
     private lateinit var urlField: EditText
     private lateinit var status: TextView
     private lateinit var logoutButton: Button
+    private lateinit var versionText: TextView
+    private lateinit var sourceText: TextView
 
     private fun dp(v: Int) = TypedValue.applyDimension(TypedValue.COMPLEX_UNIT_DIP, v.toFloat(), resources.displayMetrics).toInt()
 
@@ -60,9 +62,22 @@ class MainActivity : Activity() {
         col.addView(buttons)
         status = text(R.string.status_logged_out, 16f, top = 16)
         col.addView(status)
-        col.addView(text(R.string.install_hint, 13f, top = 32).apply { alpha = 0.7f })
+        col.addView(text(R.string.app_section, 13f, top = 32))
+        versionText = text(R.string.app_name, 16f, top = 4)
+        col.addView(versionText)
+        col.addView(Button(this).apply {
+            setText(R.string.update_check)
+            setOnClickListener { Updater.manualCheck(this@MainActivity) }
+            layoutParams = LinearLayout.LayoutParams(WRAP_CONTENT, WRAP_CONTENT).apply { topMargin = dp(8) }
+        })
+        sourceText = text(R.string.source_unknown, 13f, top = 12).apply {
+            alpha = 0.8f
+            setOnClickListener { Updater.openGuide(this@MainActivity) }
+        }
+        col.addView(sourceText)
         val scroll = ScrollView(this).apply { fitsSystemWindows = true; addView(col) }
         setContentView(scroll)
+        Updater.autoCheck(this)
     }
 
     override fun onResume() {
@@ -75,6 +90,8 @@ class MainActivity : Activity() {
         val ok = url != null && Ha.loggedIn(this)
         status.text = if (ok) getString(R.string.status_logged_in, url) else getString(R.string.status_logged_out)
         logoutButton.visibility = if (ok) View.VISIBLE else View.GONE
+        versionText.text = getString(R.string.version, Updater.versionName(this))
+        sourceText.text = Updater.sourceText(this)
     }
 
     private fun login() {
