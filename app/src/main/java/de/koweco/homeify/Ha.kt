@@ -21,7 +21,7 @@ object Ha {
 
     /** Sidebar im Auto ausblenden (Frontend-Einstellung „dockedSidebar“), damit das Dashboard die Fläche bekommt. */
     private const val CAR_SCRIPT =
-        "try{if(!localStorage.getItem('dockedSidebar'))localStorage.setItem('dockedSidebar','\"always_hidden\"');}catch(e){}"
+        "try{localStorage.setItem('dockedSidebar','\"always_hidden\"');}catch(e){}"
 
     private fun prefs(c: Context) = c.getSharedPreferences(PREFS, Context.MODE_PRIVATE)
 
