@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Homeify</string>
+    <string name="intro">Zeigt dein Home-Assistant-Dashboard in Android Auto – im geteilten Bildschirm neben der Karte. Dashboard, Theme und Karten kommen aus Home Assistant.</string>
+    <string name="url_label">Home-Assistant-Adresse</string>
+    <string name="url_hint">https://ha.example.de</string>
+    <string name="url_help">Am besten die Adresse, die auch unterwegs erreichbar ist.</string>
+    <string name="login">Anmelden</string>
+    <string name="logout">Abmelden</string>
+    <string name="preview">Vorschau</string>
+    <string name="url_invalid">Bitte eine gültige Adresse eingeben.</string>
+    <string name="login_ok">Angemeldet</string>
+    <string name="status_logged_in">✓ Angemeldet bei %1$s</string>
+    <string name="status_logged_out">Nicht angemeldet</string>
+    <string name="install_hint">Damit Homeify im Auto erscheint, muss die App wie Watchify mit KingInstaller (Shizuku) installiert werden. In Android Auto unter „Launcher anpassen“ einschalten.</string>
+    <string name="car_no_login">Bitte zuerst in Homeify auf dem Handy anmelden.</string>
+    <string name="car_offline">Keine Verbindung zu Home Assistant – neuer Versuch in wenigen Sekunden …</string>
+</resources>
