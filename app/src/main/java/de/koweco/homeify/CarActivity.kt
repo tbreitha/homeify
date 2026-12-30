@@ -18,7 +18,7 @@ import com.google.android.apps.auto.sdk.CarActivity
 import com.google.android.apps.auto.sdk.CarActivityService
 
 /**
- * Einstieg in Android Auto über die Projektions-Schnittstelle (wie Watchify): läuft wie eine normale App und
+ * Einstieg in Android Auto über die Projektions-Schnittstelle: läuft wie eine normale App und
  * kann deshalb im geteilten Bildschirm neben Google Maps stehen.
  */
 class CarService : CarActivityService() {
@@ -85,7 +85,7 @@ class HomeCarActivity : CarActivity() {
     }
 
     /**
-     * Vollbild wie bei Watchify/Fermata: Android Auto legt im geteilten Bildschirm sonst einen grauen Balken
+     * Vollbild wie bei Fermata: Android Auto legt im geteilten Bildschirm sonst einen grauen Balken
      * über den oberen Rand.
      */
     @Suppress("DEPRECATION")

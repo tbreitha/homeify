@@ -36,7 +36,7 @@
             android:exported="false"
             android:theme="@android:style/Theme.DeviceDefault.NoActionBar" />
 
-        <!-- Android Auto: Projektions-App (geteilter Bildschirm neben Maps), wie Watchify.
+        <!-- Android Auto: Projektions-App (geteilter Bildschirm neben Maps).
              Erscheint im Auto nur, wenn die App mit Installationsquelle Play Store installiert ist (KingInstaller). -->
         <service
             android:name=".CarService"
