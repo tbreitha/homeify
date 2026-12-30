@@ -9,8 +9,7 @@ Assistant**. Change something in Home Assistant and you see it in the car right 
 ![Homeify: Home Assistant dashboard in Android Auto next to the map](docs/auto-zuhause.png)
 
 **Download:** [latest release](https://github.com/tbreitha/homeify/releases/latest) (`Homeify-<version>.apk`) ·
-Installation for the car: [English](#installation-for-android-auto) / [Deutsch](#installation-für-android-auto) ·
-Sister project: [Watchify – IPTV & Jellyfin for Android Auto](https://github.com/tbreitha/watchify-aa)
+Installation for the car: [English](#installation-for-android-auto) / [Deutsch](#installation-für-android-auto)
 
 ## English
 
@@ -20,7 +19,7 @@ The app itself is in German; menu names are given in German with the English mea
 
 - **Your dashboard, unchanged:** default dashboard of your Home Assistant user, including custom cards (Mushroom,
   ApexCharts, card-mod …), themes and animated backgrounds. The sidebar is hidden in the car; ☰ opens it.
-- **Split screen** next to Google Maps (Android Auto projection app, like Fermata Auto / Watchify).
+- **Split screen** next to Google Maps (Android Auto projection app, like Fermata Auto).
 - **Only address + login in the app:** the login is done on Home Assistant's own login page; the app keeps only the
   session that Home Assistant issues (no password is stored). *Abmelden* (log out) removes it.
 - Dead spot? The app shows a notice and retries automatically.
@@ -51,8 +50,6 @@ settings is not enough for this. Without root it works with **[KingInstaller](ht
 3. Install `Homeify-<version>.apk` with [KingInstaller](https://github.com/fcaronte/KingInstaller): try the classic method first,
    otherwise turn on the “Shizuku Trick” switch.
 
-- Detailed step-by-step guide (applies to Homeify as well):
-  [Watchify – ANDROID-AUTO.en.md](https://github.com/tbreitha/watchify-aa/blob/main/ANDROID-AUTO.en.md).
 - **Always install updates from within the app** (*Nach Updates suchen*) or with KingInstaller. A normal installation
   (tapping the file, another store) breaks the entry – the app is then missing in the car until it is installed with
   KingInstaller again.
@@ -128,8 +125,6 @@ Ohne Root geht das mit **[KingInstaller](https://github.com/fcaronte/KingInstall
 3. `Homeify-<version>.apk` mit [KingInstaller](https://github.com/fcaronte/KingInstaller) installieren: zuerst die klassische Methode, sonst mit dem
    Schalter „Shizuku Trick“.
 
-- Ausführliche Schritt-für-Schritt-Anleitung (gilt für Homeify genauso):
-  [Watchify – ANDROID-AUTO.md](https://github.com/tbreitha/watchify-aa/blob/main/ANDROID-AUTO.md).
 - **Updates immer über die App** (*Nach Updates suchen*) bzw. KingInstaller installieren. Ein normales Installieren
   (Datei antippen, anderer Store) macht den Eintrag kaputt – dann fehlt die App im Auto, bis sie wieder mit
   KingInstaller installiert wird.
